@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Training outputs are large. Under the B-OPSD and OPSD result trees, publish
+# only pipeline logs and repeated evaluation artifacts.
+B-OPSD/**/*
+OPSD/**/*
+!B-OPSD/**/
+!OPSD/**/
+!B-OPSD/**/pipeline_logs/
+!B-OPSD/**/pipeline_logs/**
+!B-OPSD/**/repeated_eval/
+!B-OPSD/**/repeated_eval/**
+!OPSD/**/pipeline_logs/
+!OPSD/**/pipeline_logs/**
+!OPSD/**/repeated_eval/
+!OPSD/**/repeated_eval/**

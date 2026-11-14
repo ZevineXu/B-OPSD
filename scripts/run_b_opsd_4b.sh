@@ -1,0 +1,48 @@
+accelerate launch \
+    --config_file accelerate.yaml \
+    --num_processes 2 \
+    --gradient_accumulation_steps 4 \
+    --main_process_port 12961 \
+    opsd_train_my.py \
+    --model_name_or_path /work/xuzhi/models/Qwen3-4B \
+    --learning_rate 5e-6 \
+    --max_grad_norm 0.1 \
+    --per_device_train_batch_size 4 \
+    --gradient_checkpointing \
+    --gradient_accumulation_steps 4 \
+    --output_dir ./output_my/qwen34b_problem_brief_opsd_my_v3_checkpoint_only_relevant_principles_pitfalls_2 \
+    --run_config qwen34b_problem_brief_opsd_my_v3_only_relevant_principles_pitfalls_2 \
+    --max_steps 100 \
+    --max_completion_length 1024 \
+    --save_steps 25 \
+    --logging_steps 2 \
+    --attn_implementation flash_attention_2 \
+    --torch_dtype bfloat16 \
+    --max_length 20000 \
+    --beta 0 \
+    --use_vllm \
+    --vllm_mode colocate \
+    --vllm_gpu_memory_utilization 0.5 \
+    --vllm_tensor_parallel_size 1 \
+    --use_peft \
+    --lora_r 64 \
+    --lora_alpha 128 \
+    --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj \
+    --temperature 1.1 \
+    --top_p 0.95 \
+    --top_k 20 \
+    --lmbda 1 \
+    --fixed_teacher \
+    --jsd_token_clip 0.05 \
+    --use_problem_brief \
+    --problem_brief_source base_model \
+    --problem_brief_external_model Qwen3-30B-A3B \
+    --problem_brief_external_base_url http://10.8.176.57:22302/v1 \
+    --problem_brief_external_concurrency 16 \
+    --problem_brief_cache_path /work/xuzhi/code/OPSD/contract_cache/problem_briefs_checkpoint_refresh_4b_base_model_only_relevant_principles_pitfalls.jsonl \
+    --problem_brief_batch_size 64 \
+    --problem_brief_refresh_cache_dir ./output_my/qwen34b_problem_brief_opsd_my_v3_checkpoint_only_relevant_principles_pitfalls_2/qwen34b_problem_brief_opsd_my_v3_only_relevant_principles_pitfalls_2/problem_brief_checkpoint_cache \
+    --problem_brief_max_tokens 30720 \
+    --problem_brief_temperature 0.0 \
+    --problem_brief_top_p 1.0 \
+    --report_to none

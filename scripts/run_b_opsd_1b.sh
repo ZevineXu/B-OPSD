@@ -1,0 +1,47 @@
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+accelerate launch \
+    --config_file accelerate.yaml \
+    --num_processes 2 \
+    --gradient_accumulation_steps 4 \
+    --main_process_port 12361 \
+    b_opsd_train.py \
+    --model_name_or_path /work/xuzhi/models/Qwen3-1.7B \
+    --learning_rate 5e-6 \
+    --max_grad_norm 0.1 \
+    --per_device_train_batch_size 4 \
+    --gradient_checkpointing \
+    --gradient_accumulation_steps 4 \
+    --output_dir ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh_reverse \
+    --run_config qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh_reverse \
+    --max_steps 100 \
+    --max_completion_length 1024 \
+    --save_steps 25 \
+    --logging_steps 2 \
+    --attn_implementation flash_attention_2 \
+    --torch_dtype bfloat16 \
+    --max_length 20000 \
+    --beta 0 \
+    --use_vllm \
+    --vllm_mode colocate \
+    --vllm_gpu_memory_utilization 0.6 \
+    --vllm_tensor_parallel_size 1 \
+    --use_peft \
+    --lora_r 64 \
+    --lora_alpha 128 \
+    --lora_target_modules q_proj k_proj v_proj o_proj gate_proj up_proj down_proj \
+    --temperature 1.1 \
+    --top_p 0.95 \
+    --top_k 20 \
+    --lmbda 1 \
+    --fixed_teacher \
+    --jsd_token_clip 0.05 \
+    --use_problem_brief \
+    --refresh_problem_briefs_on_save \
+    --problem_brief_source base_model \
+    --problem_brief_cache_path /work/xuzhi/code/OPSD/contract_cache/problem_briefs_my_v2_selfthink_1b_base_model_refresh_reverse.jsonl \
+    --problem_brief_batch_size 64 \
+    --problem_brief_max_tokens 30720 \
+    --problem_brief_temperature 0.0 \
+    --problem_brief_top_p 1.0 \
+    --report_to none

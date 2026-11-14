@@ -1,0 +1,1076 @@
+W1111 17:13:08.028000 3766668 site-packages/torch/distributed/run.py:774] 
+W1111 17:13:08.028000 3766668 site-packages/torch/distributed/run.py:774] *****************************************
+W1111 17:13:08.028000 3766668 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1111 17:13:08.028000 3766668 site-packages/torch/distributed/run.py:774] *****************************************
+<string>:24: FutureWarning: `torch_dtype` is deprecated and will be removed in version 0.27.0, please use `dtype` instead.
+
+================================================================================
+RUN CONFIGURATION
+================================================================================
+WandB Run Name: qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh_lr5e-6_bs32
+Output Directory: output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh
+================================================================================
+
+
+================================================================================
+Loading model with dtype: torch.bfloat16
+Using attention implementation: flash_attention_2
+================================================================================
+
+<string>:24: FutureWarning: `torch_dtype` is deprecated and will be removed in version 0.27.0, please use `dtype` instead.
+
+================================================================================
+RUN CONFIGURATION
+================================================================================
+WandB Run Name: qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh_lr5e-6_bs32
+Output Directory: output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh
+================================================================================
+
+
+================================================================================
+Loading model with dtype: torch.bfloat16
+Using attention implementation: flash_attention_2
+================================================================================
+
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.62it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 41.14it/s]
+Loaded 3200 problem briefs from /work/xuzhi/code/B-OPSD/contract_cache/problem_briefs_my_v2_selfthink_1b_base_model_refresh_reverse.jsonl
+
+================================================================================
+PROBLEM BRIEF MODE ENABLED
+Teacher scores student rollouts conditioned on base_model problem briefs.
+================================================================================
+
+
+================================================================================
+FIXED TEACHER MODE ENABLED
+Teacher will use the initial policy (base model without LoRA adapters)
+Student will update with LoRA adapters
+================================================================================
+
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loaded 3200 problem briefs from /work/xuzhi/code/B-OPSD/contract_cache/problem_briefs_my_v2_selfthink_1b_base_model_refresh_reverse.jsonl
+
+================================================================================
+PROBLEM BRIEF MODE ENABLED
+Teacher scores student rollouts conditioned on base_model problem briefs.
+================================================================================
+
+
+================================================================================
+FIXED TEACHER MODE ENABLED
+Teacher will use the initial policy (base model without LoRA adapters)
+Student will update with LoRA adapters
+================================================================================
+
+`torch_dtype` is deprecated! Use `dtype` instead!
+[rank1]:[W1111 17:13:24.692249278 ProcessGroupGloo.cpp:514] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank0]:[W1111 17:13:24.692280418 ProcessGroupGloo.cpp:514] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[Gloo] Rank [Gloo] Rank 10 is connected to  is connected to 11 peer ranks.  peer ranks. Expected number of connected peer ranks is : Expected number of connected peer ranks is : 11
+
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  3.27it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  3.27it/s]
+
+Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 3/7 [00:00<00:00, 29.89it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:00<00:00, 28.59it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 7/7 [00:00<00:00, 28.73it/s]
+Capturing CUDA graphs (decode, FULL):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 5/5 [00:00<00:00, 44.61it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 5/5 [00:00<00:00, 44.53it/s]
+Problem brief preflight dataset[0:3200]: 3200 unique problems, 3200 cached, 0 missing.Problem brief preflight dataset[0:3200]: 3200 unique problems, 3200 cached, 0 missing.
+
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+Installed CUDA version 12.4 does not match the version torch was compiled with 12.8 but since the APIs are compatible, accepting this combination
+Installed CUDA version 12.4 does not match the version torch was compiled with 12.8 but since the APIs are compatible, accepting this combination
+[rank1]:W1111 17:13:42.607000 3766973 site-packages/torch/utils/cpp_extension.py:2425] TORCH_CUDA_ARCH_LIST is not set, all archs for visible cards are included for compilation. 
+[rank1]:W1111 17:13:42.607000 3766973 site-packages/torch/utils/cpp_extension.py:2425] If this is not desired, please set os.environ['TORCH_CUDA_ARCH_LIST'] to specific architectures.
+  0%|          | 0/100 [00:00<?, ?it/s]vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3370, avg length: 842.5, speed: 609.0 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3743, avg length: 935.8, speed: 675.0 tok/s
+/work/xuzhi/miniconda3/envs/opsd/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+/work/xuzhi/miniconda3/envs/opsd/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+vLLM generation done - elapsed time: 4.44s, prompts: 4, total tokens: 2420, avg length: 605.0, speed: 544.9 tok/s
+vLLM generation done - elapsed time: 5.28s, prompts: 4, total tokens: 2434, avg length: 608.5, speed: 460.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3372, avg length: 843.0, speed: 616.6 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3312, avg length: 828.0, speed: 603.1 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3433, avg length: 858.2, speed: 627.1 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3552, avg length: 888.0, speed: 645.1 tok/s
+  1%|          | 1/100 [00:26<42:56, 26.02s/it]vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2649, avg length: 662.2, speed: 492.5 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 730.0 tok/s
+vLLM generation done - elapsed time: 5.28s, prompts: 4, total tokens: 2538, avg length: 634.5, speed: 480.3 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3015, avg length: 753.8, speed: 557.1 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3291, avg length: 822.8, speed: 599.9 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3993, avg length: 998.2, speed: 718.8 tok/s
+vLLM generation done - elapsed time: 3.98s, prompts: 4, total tokens: 1915, avg length: 478.8, speed: 480.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3738, avg length: 934.5, speed: 674.8 tok/s
+  2%|▏         | 2/100 [00:52<42:42, 26.15s/it]                                               {'loss': 0.0028, 'grad_norm': 0.06464903801679611, 'learning_rate': 4.95e-06, 'on_policy_loss': 0.0028, 'epoch': 0.0}
+  2%|▏         | 2/100 [00:52<42:42, 26.15s/it]vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2796, avg length: 699.0, speed: 518.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3990, avg length: 997.5, speed: 713.2 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3193, avg length: 798.2, speed: 587.3 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4041, avg length: 1010.2, speed: 725.0 tok/s
+vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2676, avg length: 669.0, speed: 504.8 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2738, avg length: 684.5, speed: 505.5 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2841, avg length: 710.2, speed: 529.7 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3520, avg length: 880.0, speed: 639.3 tok/s
+  3%|▎         | 3/100 [01:18<42:18, 26.17s/it]vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2860, avg length: 715.0, speed: 526.3 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3138, avg length: 784.5, speed: 575.0 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3102, avg length: 775.5, speed: 570.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3710, avg length: 927.5, speed: 670.1 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2973, avg length: 743.2, speed: 547.4 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3013, avg length: 753.2, speed: 554.0 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3194, avg length: 798.5, speed: 585.8 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3331, avg length: 832.8, speed: 605.1 tok/s
+  4%|▍         | 4/100 [01:44<41:48, 26.13s/it]                                               {'loss': 0.0024, 'grad_norm': 0.07130618393421173, 'learning_rate': 4.85e-06, 'on_policy_loss': 0.0024, 'epoch': 0.0}
+  4%|▍         | 4/100 [01:44<41:48, 26.13s/it]vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2657, avg length: 664.2, speed: 495.5 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2931, avg length: 732.8, speed: 540.7 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3175, avg length: 793.8, speed: 585.0 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2889, avg length: 722.2, speed: 531.3 tok/s
+vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2917, avg length: 729.2, speed: 542.0 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 3100, avg length: 775.0, speed: 573.7 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3299, avg length: 824.8, speed: 600.3 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3600, avg length: 900.0, speed: 651.6 tok/s
+  5%|▌         | 5/100 [02:10<41:12, 26.03s/it]vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3712, avg length: 928.0, speed: 669.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.3 tok/s
+vLLM generation done - elapsed time: 4.64s, prompts: 4, total tokens: 2146, avg length: 536.5, speed: 462.4 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3403, avg length: 850.8, speed: 620.7 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2985, avg length: 746.2, speed: 551.0 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3211, avg length: 802.8, speed: 590.0 tok/s
+vLLM generation done - elapsed time: 5.25s, prompts: 4, total tokens: 2325, avg length: 581.2, speed: 442.7 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3487, avg length: 871.8, speed: 632.3 tok/s
+
+================================================================================
+Saved 96 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_5.json
+================================================================================
+
+  6%|▌         | 6/100 [02:36<40:48, 26.04s/it]                                               {'loss': 0.0021, 'grad_norm': 0.05850134789943695, 'learning_rate': 4.75e-06, 'on_policy_loss': 0.0021, 'epoch': 0.01}
+  6%|▌         | 6/100 [02:36<40:48, 26.04s/it]vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3934, avg length: 983.5, speed: 710.6 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 3628, avg length: 907.0, speed: 646.9 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2947, avg length: 736.8, speed: 543.9 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3051, avg length: 762.8, speed: 551.8 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2929, avg length: 732.2, speed: 538.5 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3563, avg length: 890.8, speed: 646.7 tok/s
+vLLM generation done - elapsed time: 4.92s, prompts: 4, total tokens: 2932, avg length: 733.0, speed: 596.3 tok/s
+vLLM generation done - elapsed time: 5.64s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 725.9 tok/s
+  7%|▋         | 7/100 [03:02<40:35, 26.19s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3670, avg length: 917.5, speed: 665.1 tok/s
+vLLM generation done - elapsed time: 5.67s, prompts: 4, total tokens: 4024, avg length: 1006.0, speed: 709.2 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2705, avg length: 676.2, speed: 504.4 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2962, avg length: 740.5, speed: 547.6 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 2987, avg length: 746.8, speed: 543.7 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3782, avg length: 945.5, speed: 682.4 tok/s
+vLLM generation done - elapsed time: 5.29s, prompts: 4, total tokens: 2743, avg length: 685.8, speed: 518.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 2985, avg length: 746.2, speed: 545.7 tok/s
+  8%|▊         | 8/100 [03:29<40:15, 26.25s/it]                                               {'loss': 0.0007, 'grad_norm': 0.04925643280148506, 'learning_rate': 4.65e-06, 'on_policy_loss': 0.0007, 'epoch': 0.01}
+  8%|▊         | 8/100 [03:29<40:15, 26.25s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3215, avg length: 803.8, speed: 582.2 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3906, avg length: 976.5, speed: 706.2 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3568, avg length: 892.0, speed: 647.8 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3216, avg length: 804.0, speed: 582.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3476, avg length: 869.0, speed: 634.2 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3509, avg length: 877.2, speed: 631.3 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2522, avg length: 630.5, speed: 474.5 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2752, avg length: 688.0, speed: 508.8 tok/s
+  9%|▉         | 9/100 [03:55<39:44, 26.20s/it]vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3202, avg length: 800.5, speed: 588.0 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3379, avg length: 844.8, speed: 607.4 tok/s
+vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2718, avg length: 679.5, speed: 504.8 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3081, avg length: 770.2, speed: 566.4 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3819, avg length: 954.8, speed: 688.9 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.9 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3257, avg length: 814.2, speed: 598.6 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.2 tok/s
+ 10%|█         | 10/100 [04:22<39:40, 26.45s/it]                                                {'loss': 0.0007, 'grad_norm': 0.04838208854198456, 'learning_rate': 4.5500000000000005e-06, 'on_policy_loss': 0.0007, 'epoch': 0.01}
+ 10%|█         | 10/100 [04:22<39:40, 26.45s/it]vLLM generation done - elapsed time: 4.21s, prompts: 4, total tokens: 2313, avg length: 578.2, speed: 549.7 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 2999, avg length: 749.8, speed: 548.9 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2848, avg length: 712.0, speed: 523.2 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3742, avg length: 935.5, speed: 674.8 tok/s
+vLLM generation done - elapsed time: 5.14s, prompts: 4, total tokens: 2181, avg length: 545.2, speed: 424.1 tok/s
+vLLM generation done - elapsed time: 5.33s, prompts: 4, total tokens: 3271, avg length: 817.8, speed: 613.9 tok/s
+vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2453, avg length: 613.2, speed: 463.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3946, avg length: 986.5, speed: 712.3 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_10.json
+================================================================================
+
+ 11%|█         | 11/100 [04:48<39:00, 26.29s/it]vLLM generation done - elapsed time: 5.15s, prompts: 4, total tokens: 2319, avg length: 579.8, speed: 450.4 tok/s
+vLLM generation done - elapsed time: 5.63s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 727.4 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2760, avg length: 690.0, speed: 509.9 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 737.0 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3549, avg length: 887.2, speed: 644.7 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3464, avg length: 866.0, speed: 621.9 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3628, avg length: 907.0, speed: 658.8 tok/s
+vLLM generation done - elapsed time: 5.63s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 728.0 tok/s
+ 12%|█▏        | 12/100 [05:14<38:40, 26.37s/it]                                                {'loss': -0.0003, 'grad_norm': 0.04599308967590332, 'learning_rate': 4.450000000000001e-06, 'on_policy_loss': -0.0003, 'epoch': 0.01}
+ 12%|█▏        | 12/100 [05:15<38:40, 26.37s/it]vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 2909, avg length: 727.2, speed: 529.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.3 tok/s
+vLLM generation done - elapsed time: 3.76s, prompts: 4, total tokens: 2234, avg length: 558.5, speed: 594.3 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3670, avg length: 917.5, speed: 667.8 tok/s
+vLLM generation done - elapsed time: 5.02s, prompts: 4, total tokens: 3178, avg length: 794.5, speed: 633.3 tok/s
+vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2736, avg length: 684.0, speed: 508.3 tok/s
+vLLM generation done - elapsed time: 3.15s, prompts: 4, total tokens: 1500, avg length: 375.0, speed: 476.0 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 3941, avg length: 985.2, speed: 704.2 tok/s
+ 13%|█▎        | 13/100 [05:41<38:12, 26.35s/it]vLLM generation done - elapsed time: 4.50s, prompts: 4, total tokens: 2319, avg length: 579.8, speed: 515.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3915, avg length: 978.8, speed: 701.3 tok/s
+vLLM generation done - elapsed time: 5.24s, prompts: 4, total tokens: 2636, avg length: 659.0, speed: 503.3 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3736, avg length: 934.0, speed: 668.6 tok/s
+vLLM generation done - elapsed time: 4.56s, prompts: 4, total tokens: 2813, avg length: 703.2, speed: 617.4 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3689, avg length: 922.2, speed: 667.4 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3371, avg length: 842.8, speed: 614.9 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3423, avg length: 855.8, speed: 614.4 tok/s
+ 14%|█▍        | 14/100 [06:07<37:49, 26.39s/it]                                                {'loss': -0.0009, 'grad_norm': 0.05378466844558716, 'learning_rate': 4.350000000000001e-06, 'on_policy_loss': -0.0009, 'epoch': 0.02}
+ 14%|█▍        | 14/100 [06:07<37:49, 26.39s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3656, avg length: 914.0, speed: 662.7 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3753, avg length: 938.2, speed: 672.3 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2775, avg length: 693.8, speed: 514.4 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3570, avg length: 892.5, speed: 651.4 tok/s
+vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2883, avg length: 720.8, speed: 536.5 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3991, avg length: 997.8, speed: 719.6 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3752, avg length: 938.0, speed: 676.3 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3958, avg length: 989.5, speed: 713.2 tok/s
+ 15%|█▌        | 15/100 [06:34<37:22, 26.38s/it]vLLM generation done - elapsed time: 4.05s, prompts: 4, total tokens: 2394, avg length: 598.5, speed: 590.9 tok/s
+vLLM generation done - elapsed time: 5.33s, prompts: 4, total tokens: 2460, avg length: 615.0, speed: 462.0 tok/s
+vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2200, avg length: 550.0, speed: 417.5 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2968, avg length: 742.0, speed: 550.3 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2813, avg length: 703.2, speed: 517.0 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3279, avg length: 819.8, speed: 602.1 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3000, avg length: 750.0, speed: 553.3 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3103, avg length: 775.8, speed: 558.9 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_15.json
+================================================================================
+
+ 16%|█▌        | 16/100 [07:00<36:45, 26.25s/it]                                                {'loss': -0.0028, 'grad_norm': 0.03535851836204529, 'learning_rate': 4.25e-06, 'on_policy_loss': -0.0028, 'epoch': 0.02}
+ 16%|█▌        | 16/100 [07:00<36:45, 26.25s/it]vLLM generation done - elapsed time: 5.35s, prompts: 4, total tokens: 2585, avg length: 646.2, speed: 483.4 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3637, avg length: 909.2, speed: 661.2 tok/s
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2660, avg length: 665.0, speed: 501.2 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3045, avg length: 761.2, speed: 562.9 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3043, avg length: 760.8, speed: 557.3 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3614, avg length: 903.5, speed: 655.6 tok/s
+vLLM generation done - elapsed time: 5.20s, prompts: 4, total tokens: 2189, avg length: 547.2, speed: 421.3 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3456, avg length: 864.0, speed: 631.0 tok/s
+ 17%|█▋        | 17/100 [07:25<36:10, 26.15s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3319, avg length: 829.8, speed: 608.1 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3628, avg length: 907.0, speed: 659.1 tok/s
+vLLM generation done - elapsed time: 5.15s, prompts: 4, total tokens: 2083, avg length: 520.8, speed: 404.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3655, avg length: 913.8, speed: 659.3 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2778, avg length: 694.5, speed: 510.9 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 737.4 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3322, avg length: 830.5, speed: 607.1 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4066, avg length: 1016.5, speed: 727.3 tok/s
+ 18%|█▊        | 18/100 [07:52<35:46, 26.18s/it]                                                {'loss': -0.003, 'grad_norm': 0.030867036432027817, 'learning_rate': 4.15e-06, 'on_policy_loss': -0.003, 'epoch': 0.02}
+ 18%|█▊        | 18/100 [07:52<35:46, 26.18s/it]vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3578, avg length: 894.5, speed: 650.6 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3895, avg length: 973.8, speed: 701.5 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3129, avg length: 782.2, speed: 571.4 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3539, avg length: 884.8, speed: 645.3 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 3142, avg length: 785.5, speed: 590.7 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3527, avg length: 881.8, speed: 637.2 tok/s
+vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2820, avg length: 705.0, speed: 525.6 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3561, avg length: 890.2, speed: 645.8 tok/s
+ 19%|█▉        | 19/100 [08:18<35:22, 26.20s/it]vLLM generation done - elapsed time: 5.34s, prompts: 4, total tokens: 2723, avg length: 680.8, speed: 509.5 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3435, avg length: 858.8, speed: 628.1 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3258, avg length: 814.5, speed: 593.7 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3732, avg length: 933.0, speed: 672.1 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3189, avg length: 797.2, speed: 586.9 tok/s
+vLLM generation done - elapsed time: 5.62s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 728.3 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3340, avg length: 835.0, speed: 614.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3791, avg length: 947.8, speed: 680.1 tok/s
+ 20%|██        | 20/100 [08:45<35:06, 26.33s/it]                                                {'loss': -0.0027, 'grad_norm': 0.025388818234205246, 'learning_rate': 4.05e-06, 'on_policy_loss': -0.0027, 'epoch': 0.02}
+ 20%|██        | 20/100 [08:45<35:06, 26.33s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2935, avg length: 733.8, speed: 539.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3949, avg length: 987.2, speed: 713.9 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3223, avg length: 805.8, speed: 592.8 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3538, avg length: 884.5, speed: 638.3 tok/s
+vLLM generation done - elapsed time: 5.25s, prompts: 4, total tokens: 2492, avg length: 623.0, speed: 474.3 tok/s
+vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2692, avg length: 673.0, speed: 510.6 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2717, avg length: 679.2, speed: 504.4 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3758, avg length: 939.5, speed: 676.2 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_20.json
+================================================================================
+
+ 21%|██        | 21/100 [09:11<34:33, 26.25s/it]vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 3044, avg length: 761.0, speed: 566.4 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 2608, avg length: 652.0, speed: 483.4 tok/s
+vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2669, avg length: 667.2, speed: 496.3 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3055, avg length: 763.8, speed: 562.2 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3055, avg length: 763.8, speed: 560.2 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3557, avg length: 889.2, speed: 649.9 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 3284, avg length: 821.0, speed: 607.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3704, avg length: 926.0, speed: 665.9 tok/s
+ 22%|██▏       | 22/100 [09:37<34:04, 26.21s/it]                                                {'loss': -0.0038, 'grad_norm': 0.02381119318306446, 'learning_rate': 3.95e-06, 'on_policy_loss': -0.0038, 'epoch': 0.02}
+ 22%|██▏       | 22/100 [09:37<34:04, 26.21s/it]vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3398, avg length: 849.5, speed: 616.5 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 737.9 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2975, avg length: 743.8, speed: 547.6 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3399, avg length: 849.8, speed: 618.0 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3575, avg length: 893.8, speed: 651.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3487, avg length: 871.8, speed: 630.8 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3486, avg length: 871.5, speed: 632.0 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 739.4 tok/s
+ 23%|██▎       | 23/100 [10:03<33:43, 26.28s/it]vLLM generation done - elapsed time: 5.24s, prompts: 4, total tokens: 2655, avg length: 663.8, speed: 506.9 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3814, avg length: 953.5, speed: 686.0 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3098, avg length: 774.5, speed: 571.1 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3473, avg length: 868.2, speed: 631.3 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3576, avg length: 894.0, speed: 648.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3399, avg length: 849.8, speed: 615.7 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3588, avg length: 897.0, speed: 655.4 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3198, avg length: 799.5, speed: 582.7 tok/s
+ 24%|██▍       | 24/100 [10:29<33:15, 26.26s/it]                                                {'loss': -0.0041, 'grad_norm': 0.03046206571161747, 'learning_rate': 3.85e-06, 'on_policy_loss': -0.0041, 'epoch': 0.03}
+ 24%|██▍       | 24/100 [10:30<33:15, 26.26s/it]vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2688, avg length: 672.0, speed: 499.7 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3686, avg length: 921.5, speed: 664.1 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2949, avg length: 737.2, speed: 541.6 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3239, avg length: 809.8, speed: 594.8 tok/s
+vLLM generation done - elapsed time: 5.17s, prompts: 4, total tokens: 2220, avg length: 555.0, speed: 429.3 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2914, avg length: 728.5, speed: 536.6 tok/s
+vLLM generation done - elapsed time: 5.34s, prompts: 4, total tokens: 2930, avg length: 732.5, speed: 548.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3620, avg length: 905.0, speed: 654.1 tok/s
+ 25%|██▌       | 25/100 [10:55<32:44, 26.20s/it]vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3613, avg length: 903.2, speed: 652.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3740, avg length: 935.0, speed: 674.8 tok/s
+/work/xuzhi/miniconda3/envs/opsd/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2800, avg length: 700.0, speed: 527.1 tok/s
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2592, avg length: 648.0, speed: 487.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3177, avg length: 794.2, speed: 579.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3783, avg length: 945.8, speed: 680.7 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3389, avg length: 847.2, speed: 623.6 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3481, avg length: 870.2, speed: 631.0 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_25.json
+================================================================================
+
+ 26%|██▌       | 26/100 [11:25<33:35, 27.23s/it]                                                {'loss': -0.0041, 'grad_norm': 0.024811698123812675, 'learning_rate': 3.7500000000000005e-06, 'on_policy_loss': -0.0041, 'epoch': 0.03}
+ 26%|██▌       | 26/100 [11:25<33:35, 27.23s/it]vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3303, avg length: 825.8, speed: 604.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3508, avg length: 877.0, speed: 633.4 tok/s
+vLLM generation done - elapsed time: 4.42s, prompts: 4, total tokens: 2121, avg length: 530.2, speed: 479.5 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3194, avg length: 798.5, speed: 587.0 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3474, avg length: 868.5, speed: 628.9 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 738.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3797, avg length: 949.2, speed: 687.7 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3528, avg length: 882.0, speed: 636.9 tok/s
+ 27%|██▋       | 27/100 [11:51<32:44, 26.92s/it]vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3379, avg length: 844.8, speed: 614.2 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3513, avg length: 878.2, speed: 635.4 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3142, avg length: 785.5, speed: 577.1 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3634, avg length: 908.5, speed: 654.9 tok/s
+vLLM generation done - elapsed time: 5.33s, prompts: 4, total tokens: 3012, avg length: 753.0, speed: 564.9 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3577, avg length: 894.2, speed: 643.2 tok/s
+vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2673, avg length: 668.2, speed: 496.8 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2584, avg length: 646.0, speed: 479.5 tok/s
+ 28%|██▊       | 28/100 [12:17<32:01, 26.69s/it]                                                {'loss': -0.0044, 'grad_norm': 0.02421846054494381, 'learning_rate': 3.65e-06, 'on_policy_loss': -0.0044, 'epoch': 0.03}
+ 28%|██▊       | 28/100 [12:18<32:01, 26.69s/it]vLLM generation done - elapsed time: 5.25s, prompts: 4, total tokens: 2573, avg length: 643.2, speed: 489.9 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3313, avg length: 828.2, speed: 601.8 tok/s
+vLLM generation done - elapsed time: 5.20s, prompts: 4, total tokens: 2039, avg length: 509.8, speed: 391.8 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3874, avg length: 968.5, speed: 699.8 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3345, avg length: 836.2, speed: 610.7 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3260, avg length: 815.0, speed: 593.3 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3149, avg length: 787.2, speed: 579.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3501, avg length: 875.2, speed: 638.9 tok/s
+ 29%|██▉       | 29/100 [12:44<31:23, 26.53s/it]vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3456, avg length: 864.0, speed: 628.9 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3320, avg length: 830.0, speed: 603.9 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2777, avg length: 694.2, speed: 517.9 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3555, avg length: 888.8, speed: 648.7 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2912, avg length: 728.0, speed: 538.3 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3604, avg length: 901.0, speed: 650.5 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3889, avg length: 972.2, speed: 699.2 tok/s
+ 30%|███       | 30/100 [13:10<30:51, 26.45s/it]                                                {'loss': -0.0044, 'grad_norm': 0.02252090722322464, 'learning_rate': 3.5500000000000003e-06, 'on_policy_loss': -0.0044, 'epoch': 0.03}
+ 30%|███       | 30/100 [13:10<30:51, 26.45s/it]vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4001, avg length: 1000.2, speed: 716.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3720, avg length: 930.0, speed: 665.8 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3708, avg length: 927.0, speed: 670.8 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3827, avg length: 956.8, speed: 692.0 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.7 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4026, avg length: 1006.5, speed: 721.7 tok/s
+vLLM generation done - elapsed time: 5.25s, prompts: 4, total tokens: 2514, avg length: 628.5, speed: 478.8 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2847, avg length: 711.8, speed: 535.5 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_30.json
+================================================================================
+
+ 31%|███       | 31/100 [13:36<30:22, 26.41s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3756, avg length: 939.0, speed: 676.3 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.1 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2772, avg length: 693.0, speed: 521.1 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3485, avg length: 871.2, speed: 633.4 tok/s
+vLLM generation done - elapsed time: 5.21s, prompts: 4, total tokens: 2790, avg length: 697.5, speed: 535.8 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3042, avg length: 760.5, speed: 560.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3105, avg length: 776.2, speed: 567.3 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3705, avg length: 926.2, speed: 672.2 tok/s
+ 32%|███▏      | 32/100 [14:02<29:48, 26.31s/it]                                                {'loss': -0.0045, 'grad_norm': 0.025910168886184692, 'learning_rate': 3.45e-06, 'on_policy_loss': -0.0045, 'epoch': 0.03}
+ 32%|███▏      | 32/100 [14:02<29:48, 26.31s/it]vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3283, avg length: 820.8, speed: 600.5 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3357, avg length: 839.2, speed: 608.6 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2863, avg length: 715.8, speed: 529.3 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3940, avg length: 985.0, speed: 705.9 tok/s
+vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 3181, avg length: 795.2, speed: 592.0 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.4 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3251, avg length: 812.8, speed: 592.1 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 738.5 tok/s
+ 33%|███▎      | 33/100 [14:29<29:24, 26.34s/it]vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3136, avg length: 784.0, speed: 578.9 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3202, avg length: 800.5, speed: 585.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3409, avg length: 852.2, speed: 622.4 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.3 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2938, avg length: 734.5, speed: 542.4 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.7 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 3041, avg length: 760.2, speed: 564.1 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3375, avg length: 843.8, speed: 613.4 tok/s
+ 34%|███▍      | 34/100 [14:55<28:57, 26.33s/it]                                                {'loss': -0.0046, 'grad_norm': 0.02994607388973236, 'learning_rate': 3.3500000000000005e-06, 'on_policy_loss': -0.0046, 'epoch': 0.04}
+ 34%|███▍      | 34/100 [14:55<28:57, 26.33s/it]vLLM generation done - elapsed time: 5.24s, prompts: 4, total tokens: 2573, avg length: 643.2, speed: 491.4 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3998, avg length: 999.5, speed: 720.6 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 2902, avg length: 725.5, speed: 537.5 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3940, avg length: 985.0, speed: 708.0 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3125, avg length: 781.2, speed: 577.8 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2953, avg length: 738.2, speed: 543.2 tok/s
+vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2535, avg length: 633.8, speed: 481.0 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3136, avg length: 784.0, speed: 574.8 tok/s
+ 35%|███▌      | 35/100 [15:21<28:26, 26.26s/it]vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 3082, avg length: 770.5, speed: 571.3 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3557, avg length: 889.2, speed: 649.1 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3027, avg length: 756.8, speed: 555.6 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3220, avg length: 805.0, speed: 589.9 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2906, avg length: 726.5, speed: 539.3 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3129, avg length: 782.2, speed: 578.3 tok/s
+vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2584, avg length: 646.0, speed: 481.5 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4015, avg length: 1003.8, speed: 717.5 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_35.json
+================================================================================
+
+ 36%|███▌      | 36/100 [15:47<27:58, 26.23s/it]                                                {'loss': -0.0059, 'grad_norm': 0.027662377804517746, 'learning_rate': 3.2500000000000002e-06, 'on_policy_loss': -0.0059, 'epoch': 0.04}
+ 36%|███▌      | 36/100 [15:47<27:58, 26.23s/it]vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3899, avg length: 974.8, speed: 704.3 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 730.9 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3101, avg length: 775.2, speed: 567.4 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3903, avg length: 975.8, speed: 706.6 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3291, avg length: 822.8, speed: 602.6 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3229, avg length: 807.2, speed: 587.7 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3031, avg length: 757.8, speed: 555.8 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3681, avg length: 920.2, speed: 667.1 tok/s
+ 37%|███▋      | 37/100 [16:14<27:34, 26.26s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2965, avg length: 741.2, speed: 545.4 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3588, avg length: 897.0, speed: 647.5 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3158, avg length: 789.5, speed: 577.4 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.0 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3299, avg length: 824.8, speed: 598.4 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3792, avg length: 948.0, speed: 685.7 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2804, avg length: 701.0, speed: 516.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4054, avg length: 1013.5, speed: 729.2 tok/s
+ 38%|███▊      | 38/100 [16:40<27:13, 26.34s/it]                                                {'loss': -0.0058, 'grad_norm': 0.02459806017577648, 'learning_rate': 3.1500000000000003e-06, 'on_policy_loss': -0.0058, 'epoch': 0.04}
+ 38%|███▊      | 38/100 [16:40<27:13, 26.34s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3649, avg length: 912.2, speed: 657.3 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4063, avg length: 1015.8, speed: 730.9 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3515, avg length: 878.8, speed: 638.4 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4029, avg length: 1007.2, speed: 719.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3394, avg length: 848.5, speed: 619.2 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3391, avg length: 847.8, speed: 617.0 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3442, avg length: 860.5, speed: 627.8 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3442, avg length: 860.5, speed: 622.6 tok/s
+ 39%|███▉      | 39/100 [17:06<26:48, 26.37s/it]vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2837, avg length: 709.2, speed: 528.5 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3834, avg length: 958.5, speed: 693.6 tok/s
+vLLM generation done - elapsed time: 5.14s, prompts: 4, total tokens: 2824, avg length: 706.0, speed: 549.8 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3762, avg length: 940.5, speed: 678.1 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2965, avg length: 741.2, speed: 548.4 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3568, avg length: 892.0, speed: 653.5 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3730, avg length: 932.5, speed: 675.5 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.0 tok/s
+ 40%|████      | 40/100 [17:33<26:19, 26.32s/it]                                                {'loss': -0.0055, 'grad_norm': 0.024838805198669434, 'learning_rate': 3.05e-06, 'on_policy_loss': -0.0055, 'epoch': 0.04}
+ 40%|████      | 40/100 [17:33<26:19, 26.32s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3160, avg length: 790.0, speed: 578.4 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3934, avg length: 983.5, speed: 707.8 tok/s
+vLLM generation done - elapsed time: 5.33s, prompts: 4, total tokens: 2505, avg length: 626.2, speed: 470.3 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2941, avg length: 735.2, speed: 548.2 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3324, avg length: 831.0, speed: 606.3 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3438, avg length: 859.5, speed: 623.3 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3444, avg length: 861.0, speed: 624.0 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.5 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_40.json
+================================================================================
+
+ 41%|████      | 41/100 [17:59<25:51, 26.30s/it]vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2471, avg length: 617.8, speed: 468.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3486, avg length: 871.5, speed: 627.5 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3282, avg length: 820.5, speed: 598.1 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4073, avg length: 1018.2, speed: 730.0 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3498, avg length: 874.5, speed: 635.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3575, avg length: 893.8, speed: 646.8 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3598, avg length: 899.5, speed: 651.0 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.0 tok/s
+ 42%|████▏     | 42/100 [18:25<25:29, 26.37s/it]                                                {'loss': -0.0064, 'grad_norm': 0.024848124012351036, 'learning_rate': 2.95e-06, 'on_policy_loss': -0.0064, 'epoch': 0.05}
+ 42%|████▏     | 42/100 [18:26<25:29, 26.37s/it]vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3083, avg length: 770.8, speed: 568.6 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4067, avg length: 1016.8, speed: 725.1 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3101, avg length: 775.2, speed: 565.1 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3381, avg length: 845.2, speed: 615.7 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3010, avg length: 752.5, speed: 552.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3919, avg length: 979.8, speed: 708.2 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3919, avg length: 979.8, speed: 705.2 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3852, avg length: 963.0, speed: 689.1 tok/s
+ 43%|████▎     | 43/100 [18:52<25:04, 26.40s/it]vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2701, avg length: 675.2, speed: 508.9 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3325, avg length: 831.2, speed: 609.6 tok/s
+vLLM generation done - elapsed time: 5.08s, prompts: 4, total tokens: 1931, avg length: 482.8, speed: 379.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3880, avg length: 970.0, speed: 697.9 tok/s
+vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2505, avg length: 626.2, speed: 472.7 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3768, avg length: 942.0, speed: 679.0 tok/s
+vLLM generation done - elapsed time: 4.64s, prompts: 4, total tokens: 3013, avg length: 753.2, speed: 648.8 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2892, avg length: 723.0, speed: 532.8 tok/s
+ 44%|████▍     | 44/100 [19:18<24:32, 26.29s/it]                                                {'loss': -0.0058, 'grad_norm': 0.026368359103798866, 'learning_rate': 2.85e-06, 'on_policy_loss': -0.0058, 'epoch': 0.05}
+ 44%|████▍     | 44/100 [19:18<24:32, 26.29s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3118, avg length: 779.5, speed: 571.1 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3981, avg length: 995.2, speed: 716.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3729, avg length: 932.2, speed: 674.8 tok/s
+vLLM generation done - elapsed time: 5.64s, prompts: 4, total tokens: 3972, avg length: 993.0, speed: 703.8 tok/s
+vLLM generation done - elapsed time: 5.04s, prompts: 4, total tokens: 3016, avg length: 754.0, speed: 599.0 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3418, avg length: 854.5, speed: 623.4 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.2 tok/s
+vLLM generation done - elapsed time: 5.66s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 723.2 tok/s
+ 45%|████▌     | 45/100 [19:45<24:10, 26.37s/it]vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3346, avg length: 836.5, speed: 607.6 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 3670, avg length: 917.5, speed: 654.4 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3409, avg length: 852.2, speed: 623.9 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 3785, avg length: 946.2, speed: 676.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3114, avg length: 778.5, speed: 563.7 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.3 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3515, avg length: 878.8, speed: 638.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3745, avg length: 936.2, speed: 669.7 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_45.json
+================================================================================
+
+ 46%|████▌     | 46/100 [20:11<23:49, 26.48s/it]                                                {'loss': -0.006, 'grad_norm': 0.026159878820180893, 'learning_rate': 2.7500000000000004e-06, 'on_policy_loss': -0.006, 'epoch': 0.05}
+ 46%|████▌     | 46/100 [20:11<23:49, 26.48s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3092, avg length: 773.0, speed: 566.1 tok/s
+vLLM generation done - elapsed time: 5.62s, prompts: 4, total tokens: 3654, avg length: 913.5, speed: 649.7 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.9 tok/s
+vLLM generation done - elapsed time: 5.65s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 725.6 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3857, avg length: 964.2, speed: 695.1 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3674, avg length: 918.5, speed: 658.1 tok/s
+vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2386, avg length: 596.5, speed: 452.4 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3858, avg length: 964.5, speed: 696.0 tok/s
+ 47%|████▋     | 47/100 [20:38<23:26, 26.53s/it]vLLM generation done - elapsed time: 4.26s, prompts: 4, total tokens: 2835, avg length: 708.8, speed: 665.5 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3546, avg length: 886.5, speed: 638.7 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 3123, avg length: 780.8, speed: 583.0 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 729.9 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3576, avg length: 894.0, speed: 651.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3410, avg length: 852.5, speed: 616.9 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3280, avg length: 820.0, speed: 597.1 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3427, avg length: 856.8, speed: 622.0 tok/s
+ 48%|████▊     | 48/100 [21:04<22:57, 26.49s/it]                                                {'loss': -0.0064, 'grad_norm': 0.022264428436756134, 'learning_rate': 2.6500000000000005e-06, 'on_policy_loss': -0.0064, 'epoch': 0.05}
+ 48%|████▊     | 48/100 [21:05<22:57, 26.49s/it]vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3246, avg length: 811.5, speed: 598.4 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3686, avg length: 921.5, speed: 667.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3711, avg length: 927.8, speed: 670.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3704, avg length: 926.0, speed: 662.9 tok/s
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2943, avg length: 735.8, speed: 554.0 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3572, avg length: 893.0, speed: 644.4 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3622, avg length: 905.5, speed: 656.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3644, avg length: 911.0, speed: 657.4 tok/s
+ 49%|████▉     | 49/100 [21:31<22:29, 26.47s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3068, avg length: 767.0, speed: 564.1 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3643, avg length: 910.8, speed: 658.5 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 737.1 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.7 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 2923, avg length: 730.8, speed: 542.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.9 tok/s
+vLLM generation done - elapsed time: 4.01s, prompts: 4, total tokens: 2384, avg length: 596.0, speed: 594.1 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2762, avg length: 690.5, speed: 515.5 tok/s
+ 50%|█████     | 50/100 [21:57<22:00, 26.41s/it]                                                {'loss': -0.0062, 'grad_norm': 0.02489243634045124, 'learning_rate': 2.55e-06, 'on_policy_loss': -0.0062, 'epoch': 0.05}
+ 50%|█████     | 50/100 [21:57<22:00, 26.41s/it]vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3090, avg length: 772.5, speed: 564.8 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3449, avg length: 862.2, speed: 626.9 tok/s
+/work/xuzhi/miniconda3/envs/opsd/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3810, avg length: 952.5, speed: 685.2 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 3879, avg length: 969.8, speed: 693.2 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3323, avg length: 830.8, speed: 607.5 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3843, avg length: 960.8, speed: 695.3 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3447, avg length: 861.8, speed: 627.3 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3805, avg length: 951.2, speed: 681.2 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_50.json
+================================================================================
+
+ 51%|█████     | 51/100 [22:27<22:24, 27.44s/it]vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2909, avg length: 727.2, speed: 549.3 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3085, avg length: 771.2, speed: 569.3 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3280, avg length: 820.0, speed: 597.9 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4064, avg length: 1016.0, speed: 728.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3711, avg length: 927.8, speed: 670.1 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.5 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3203, avg length: 800.8, speed: 586.5 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3506, avg length: 876.5, speed: 638.3 tok/s
+ 52%|█████▏    | 52/100 [22:53<21:37, 27.04s/it]                                                {'loss': -0.0068, 'grad_norm': 0.0238028634339571, 'learning_rate': 2.4500000000000003e-06, 'on_policy_loss': -0.0068, 'epoch': 0.06}
+ 52%|█████▏    | 52/100 [22:53<21:37, 27.04s/it]vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3179, avg length: 794.8, speed: 580.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3662, avg length: 915.5, speed: 662.5 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2875, avg length: 718.8, speed: 540.0 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3247, avg length: 811.8, speed: 593.4 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2880, avg length: 720.0, speed: 529.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3940, avg length: 985.0, speed: 707.2 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3004, avg length: 751.0, speed: 554.9 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3458, avg length: 864.5, speed: 626.1 tok/s
+ 53%|█████▎    | 53/100 [23:19<21:00, 26.81s/it]vLLM generation done - elapsed time: 5.28s, prompts: 4, total tokens: 2591, avg length: 647.8, speed: 490.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3513, avg length: 878.2, speed: 635.1 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3374, avg length: 843.5, speed: 610.4 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3548, avg length: 887.0, speed: 638.0 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3480, avg length: 870.0, speed: 634.6 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.5 tok/s
+vLLM generation done - elapsed time: 5.25s, prompts: 4, total tokens: 2512, avg length: 628.0, speed: 478.9 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3999, avg length: 999.8, speed: 721.3 tok/s
+ 54%|█████▍    | 54/100 [23:46<20:26, 26.67s/it]                                                {'loss': -0.0061, 'grad_norm': 0.026441281661391258, 'learning_rate': 2.35e-06, 'on_policy_loss': -0.0061, 'epoch': 0.06}
+ 54%|█████▍    | 54/100 [23:46<20:26, 26.67s/it]vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2688, avg length: 672.0, speed: 505.0 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3383, avg length: 845.8, speed: 616.6 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3140, avg length: 785.0, speed: 575.5 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3946, avg length: 986.5, speed: 712.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3685, avg length: 921.2, speed: 664.7 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.3 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3581, avg length: 895.2, speed: 648.9 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4022, avg length: 1005.5, speed: 719.5 tok/s
+ 55%|█████▌    | 55/100 [24:12<19:55, 26.57s/it]vLLM generation done - elapsed time: 3.13s, prompts: 4, total tokens: 1727, avg length: 431.8, speed: 552.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.4 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3892, avg length: 973.0, speed: 699.6 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3351, avg length: 837.8, speed: 613.2 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3989, avg length: 997.2, speed: 715.5 tok/s
+vLLM generation done - elapsed time: 4.93s, prompts: 4, total tokens: 3004, avg length: 751.0, speed: 609.9 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3180, avg length: 795.0, speed: 583.1 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_55.json
+================================================================================
+
+ 56%|█████▌    | 56/100 [24:38<19:25, 26.50s/it]                                                {'loss': -0.0072, 'grad_norm': 0.025838352739810944, 'learning_rate': 2.25e-06, 'on_policy_loss': -0.0072, 'epoch': 0.06}
+ 56%|█████▌    | 56/100 [24:38<19:25, 26.50s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3783, avg length: 945.8, speed: 681.7 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3825, avg length: 956.2, speed: 687.5 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3227, avg length: 806.8, speed: 588.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3541, avg length: 885.2, speed: 641.6 tok/s
+vLLM generation done - elapsed time: 5.20s, prompts: 4, total tokens: 2270, avg length: 567.5, speed: 436.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3665, avg length: 916.2, speed: 663.3 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3310, avg length: 827.5, speed: 605.9 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3586, avg length: 896.5, speed: 648.2 tok/s
+ 57%|█████▋    | 57/100 [25:05<18:57, 26.46s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3493, avg length: 873.2, speed: 633.2 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3682, avg length: 920.5, speed: 667.3 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2999, avg length: 749.8, speed: 551.4 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3520, avg length: 880.0, speed: 638.7 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3188, avg length: 797.0, speed: 578.1 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4057, avg length: 1014.2, speed: 729.2 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2945, avg length: 736.2, speed: 543.8 tok/s
+vLLM generation done - elapsed time: 5.62s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 729.1 tok/s
+ 58%|█████▊    | 58/100 [25:31<18:33, 26.52s/it]                                                {'loss': -0.0064, 'grad_norm': 0.023218851536512375, 'learning_rate': 2.15e-06, 'on_policy_loss': -0.0064, 'epoch': 0.06}
+ 58%|█████▊    | 58/100 [25:31<18:33, 26.52s/it]vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.7 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.9 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3670, avg length: 917.5, speed: 665.4 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3455, avg length: 863.8, speed: 623.5 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 2766, avg length: 691.5, speed: 512.4 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3211, avg length: 802.8, speed: 585.1 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3308, avg length: 827.0, speed: 606.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3620, avg length: 905.0, speed: 652.9 tok/s
+ 59%|█████▉    | 59/100 [25:58<18:05, 26.47s/it]vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2704, avg length: 676.0, speed: 503.2 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3314, avg length: 828.5, speed: 602.8 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 3111, avg length: 777.8, speed: 576.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3400, avg length: 850.0, speed: 616.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3741, avg length: 935.2, speed: 674.7 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3624, avg length: 906.0, speed: 652.0 tok/s
+vLLM generation done - elapsed time: 4.99s, prompts: 4, total tokens: 3006, avg length: 751.5, speed: 601.9 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.5 tok/s
+ 60%|██████    | 60/100 [26:24<17:37, 26.43s/it]                                                {'loss': -0.0072, 'grad_norm': 0.025569899007678032, 'learning_rate': 2.05e-06, 'on_policy_loss': -0.0072, 'epoch': 0.07}
+ 60%|██████    | 60/100 [26:24<17:37, 26.43s/it]vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3556, avg length: 889.0, speed: 648.7 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.7 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3426, avg length: 856.5, speed: 623.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.6 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3392, avg length: 848.0, speed: 618.0 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3716, avg length: 929.0, speed: 670.4 tok/s
+vLLM generation done - elapsed time: 5.24s, prompts: 4, total tokens: 2031, avg length: 507.8, speed: 387.7 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2856, avg length: 714.0, speed: 525.5 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_60.json
+================================================================================
+
+ 61%|██████    | 61/100 [26:50<17:11, 26.45s/it]vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3359, avg length: 839.8, speed: 611.0 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3659, avg length: 914.8, speed: 662.7 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3769, avg length: 942.2, speed: 683.5 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3765, avg length: 941.2, speed: 677.2 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 736.5 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.0 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3376, avg length: 844.0, speed: 612.7 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4012, avg length: 1003.0, speed: 721.8 tok/s
+ 62%|██████▏   | 62/100 [27:17<16:44, 26.44s/it]                                                {'loss': -0.0071, 'grad_norm': 0.024477800354361534, 'learning_rate': 1.9500000000000004e-06, 'on_policy_loss': -0.0071, 'epoch': 0.07}
+ 62%|██████▏   | 62/100 [27:17<16:44, 26.44s/it]vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2619, avg length: 654.8, speed: 483.2 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3821, avg length: 955.2, speed: 688.1 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3410, avg length: 852.5, speed: 618.7 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3856, avg length: 964.0, speed: 693.9 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4022, avg length: 1005.5, speed: 720.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4091, avg length: 1022.8, speed: 733.0 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 3101, avg length: 775.2, speed: 574.5 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3423, avg length: 855.8, speed: 621.2 tok/s
+ 63%|██████▎   | 63/100 [27:43<16:18, 26.43s/it]vLLM generation done - elapsed time: 5.24s, prompts: 4, total tokens: 2390, avg length: 597.5, speed: 456.4 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2847, avg length: 711.8, speed: 523.5 tok/s
+vLLM generation done - elapsed time: 5.23s, prompts: 4, total tokens: 2466, avg length: 616.5, speed: 471.7 tok/s
+vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2630, avg length: 657.5, speed: 496.7 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3285, avg length: 821.2, speed: 598.2 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3537, avg length: 884.2, speed: 641.7 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3304, avg length: 826.0, speed: 601.0 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 4034, avg length: 1008.5, speed: 726.6 tok/s
+ 64%|██████▍   | 64/100 [28:09<15:46, 26.29s/it]                                                {'loss': -0.0074, 'grad_norm': 0.023042023181915283, 'learning_rate': 1.85e-06, 'on_policy_loss': -0.0074, 'epoch': 0.07}
+ 64%|██████▍   | 64/100 [28:09<15:46, 26.29s/it]vLLM generation done - elapsed time: 5.38s, prompts: 4, total tokens: 2957, avg length: 739.2, speed: 549.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.2 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2921, avg length: 730.2, speed: 537.6 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3628, avg length: 907.0, speed: 656.8 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3708, avg length: 927.0, speed: 669.1 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4021, avg length: 1005.2, speed: 719.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3152, avg length: 788.0, speed: 575.7 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3937, avg length: 984.2, speed: 710.8 tok/s
+ 65%|██████▌   | 65/100 [28:36<15:21, 26.33s/it]vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3676, avg length: 919.0, speed: 667.5 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.3 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2707, avg length: 676.8, speed: 499.7 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3778, avg length: 944.5, speed: 680.1 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3982, avg length: 995.5, speed: 716.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.3 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3751, avg length: 937.8, speed: 676.9 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3697, avg length: 924.2, speed: 666.4 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_65.json
+================================================================================
+
+ 66%|██████▌   | 66/100 [29:02<14:55, 26.35s/it]                                                {'loss': -0.0073, 'grad_norm': 0.02577553689479828, 'learning_rate': 1.75e-06, 'on_policy_loss': -0.0073, 'epoch': 0.07}
+ 66%|██████▌   | 66/100 [29:02<14:55, 26.35s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3149, avg length: 787.2, speed: 577.3 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3826, avg length: 956.5, speed: 689.2 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3639, avg length: 909.8, speed: 656.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.0 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3393, avg length: 848.2, speed: 616.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3949, avg length: 987.2, speed: 709.4 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3379, avg length: 844.8, speed: 617.2 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3960, avg length: 990.0, speed: 707.9 tok/s
+ 67%|██████▋   | 67/100 [29:29<14:32, 26.44s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 2814, avg length: 703.5, speed: 516.9 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3503, avg length: 875.8, speed: 634.6 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3372, avg length: 843.0, speed: 616.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3943, avg length: 985.8, speed: 706.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3237, avg length: 809.2, speed: 591.3 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3750, avg length: 937.5, speed: 676.8 tok/s
+vLLM generation done - elapsed time: 5.23s, prompts: 4, total tokens: 2560, avg length: 640.0, speed: 489.4 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3185, avg length: 796.2, speed: 583.7 tok/s
+ 68%|██████▊   | 68/100 [29:55<14:03, 26.37s/it]                                                {'loss': -0.0075, 'grad_norm': 0.026883188635110855, 'learning_rate': 1.6500000000000003e-06, 'on_policy_loss': -0.0075, 'epoch': 0.07}
+ 68%|██████▊   | 68/100 [29:55<14:03, 26.37s/it]vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3366, avg length: 841.5, speed: 613.4 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3436, avg length: 859.0, speed: 624.9 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3139, avg length: 784.8, speed: 576.6 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3318, avg length: 829.5, speed: 603.8 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3347, avg length: 836.8, speed: 613.2 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3807, avg length: 951.8, speed: 683.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3374, avg length: 843.5, speed: 616.1 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 730.8 tok/s
+ 69%|██████▉   | 69/100 [30:21<13:36, 26.34s/it]vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3751, avg length: 937.8, speed: 678.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.2 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3622, avg length: 905.5, speed: 655.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.0 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2768, avg length: 692.0, speed: 511.6 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3443, avg length: 860.8, speed: 624.1 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 3018, avg length: 754.5, speed: 562.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3706, avg length: 926.5, speed: 670.6 tok/s
+ 70%|███████   | 70/100 [30:48<13:10, 26.34s/it]                                                {'loss': -0.008, 'grad_norm': 0.025067266076803207, 'learning_rate': 1.5500000000000002e-06, 'on_policy_loss': -0.008, 'epoch': 0.08}
+ 70%|███████   | 70/100 [30:48<13:10, 26.34s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3503, avg length: 875.8, speed: 634.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3953, avg length: 988.2, speed: 711.5 tok/s
+vLLM generation done - elapsed time: 5.11s, prompts: 4, total tokens: 1962, avg length: 490.5, speed: 384.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3932, avg length: 983.0, speed: 705.6 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3394, avg length: 848.5, speed: 617.5 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3859, avg length: 964.8, speed: 696.3 tok/s
+vLLM generation done - elapsed time: 5.35s, prompts: 4, total tokens: 2854, avg length: 713.5, speed: 533.6 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3204, avg length: 801.0, speed: 584.3 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_70.json
+================================================================================
+
+ 71%|███████   | 71/100 [31:14<12:44, 26.36s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3858, avg length: 964.5, speed: 695.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4095, avg length: 1023.8, speed: 737.0 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3331, avg length: 832.8, speed: 607.0 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4020, avg length: 1005.0, speed: 722.7 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2803, avg length: 700.8, speed: 523.1 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3240, avg length: 810.0, speed: 592.1 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3658, avg length: 914.5, speed: 664.2 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3511, avg length: 877.8, speed: 636.2 tok/s
+ 72%|███████▏  | 72/100 [31:40<12:16, 26.31s/it]                                                {'loss': -0.008, 'grad_norm': 0.024490023031830788, 'learning_rate': 1.45e-06, 'on_policy_loss': -0.008, 'epoch': 0.08}
+ 72%|███████▏  | 72/100 [31:40<12:16, 26.31s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3544, avg length: 886.0, speed: 641.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3401, avg length: 850.2, speed: 611.4 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 3097, avg length: 774.2, speed: 574.4 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3876, avg length: 969.0, speed: 693.4 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3213, avg length: 803.2, speed: 594.4 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.9 tok/s
+vLLM generation done - elapsed time: 4.25s, prompts: 4, total tokens: 2129, avg length: 532.2, speed: 501.5 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 3098, avg length: 774.5, speed: 570.5 tok/s
+ 73%|███████▎  | 73/100 [32:07<11:52, 26.38s/it]vLLM generation done - elapsed time: 5.21s, prompts: 4, total tokens: 2482, avg length: 620.5, speed: 476.1 tok/s
+vLLM generation done - elapsed time: 5.27s, prompts: 4, total tokens: 2349, avg length: 587.2, speed: 445.7 tok/s
+vLLM generation done - elapsed time: 5.36s, prompts: 4, total tokens: 2959, avg length: 739.8, speed: 551.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3839, avg length: 959.8, speed: 690.7 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3384, avg length: 846.0, speed: 613.9 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.9 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3581, avg length: 895.2, speed: 650.2 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3623, avg length: 905.8, speed: 656.7 tok/s
+ 74%|███████▍  | 74/100 [32:33<11:22, 26.25s/it]                                                {'loss': -0.0079, 'grad_norm': 0.026447100564837456, 'learning_rate': 1.3500000000000002e-06, 'on_policy_loss': -0.0079, 'epoch': 0.08}
+ 74%|███████▍  | 74/100 [32:33<11:22, 26.25s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3127, avg length: 781.8, speed: 575.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3677, avg length: 919.2, speed: 664.4 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2793, avg length: 698.2, speed: 516.2 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3686, avg length: 921.5, speed: 663.4 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3528, avg length: 882.0, speed: 634.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.4 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3678, avg length: 919.5, speed: 665.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3712, avg length: 928.0, speed: 666.1 tok/s
+ 75%|███████▌  | 75/100 [32:59<10:57, 26.30s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3795, avg length: 948.8, speed: 683.5 tok/s
+vLLM generation done - elapsed time: 5.63s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 728.1 tok/s
+/work/xuzhi/miniconda3/envs/opsd/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 2969, avg length: 742.2, speed: 544.7 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3676, avg length: 919.0, speed: 669.2 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3435, avg length: 858.8, speed: 624.4 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3409, avg length: 852.2, speed: 617.9 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3604, avg length: 901.0, speed: 651.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3936, avg length: 984.0, speed: 705.7 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_75.json
+================================================================================
+
+ 76%|███████▌  | 76/100 [33:29<10:57, 27.39s/it]                                                {'loss': -0.0082, 'grad_norm': 0.024755211547017097, 'learning_rate': 1.25e-06, 'on_policy_loss': -0.0082, 'epoch': 0.08}
+ 76%|███████▌  | 76/100 [33:29<10:57, 27.39s/it]vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3857, avg length: 964.2, speed: 694.9 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 3982, avg length: 995.5, speed: 712.9 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3401, avg length: 850.2, speed: 618.1 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3702, avg length: 925.5, speed: 663.7 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3877, avg length: 969.2, speed: 699.8 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3769, avg length: 942.2, speed: 677.0 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3533, avg length: 883.2, speed: 641.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3913, avg length: 978.2, speed: 702.9 tok/s
+ 77%|███████▋  | 77/100 [33:55<10:23, 27.12s/it]vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3546, avg length: 886.5, speed: 644.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3939, avg length: 984.8, speed: 706.6 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3507, avg length: 876.8, speed: 640.6 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3708, avg length: 927.0, speed: 668.2 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3310, avg length: 827.5, speed: 603.9 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3320, avg length: 830.0, speed: 603.4 tok/s
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2504, avg length: 626.0, speed: 471.4 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3730, avg length: 932.5, speed: 673.6 tok/s
+ 78%|███████▊  | 78/100 [34:22<09:51, 26.87s/it]                                                {'loss': -0.0079, 'grad_norm': 0.027339879423379898, 'learning_rate': 1.1500000000000002e-06, 'on_policy_loss': -0.0079, 'epoch': 0.08}
+ 78%|███████▊  | 78/100 [34:22<09:51, 26.87s/it]vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3536, avg length: 884.0, speed: 636.0 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 4060, avg length: 1015.0, speed: 729.9 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3663, avg length: 915.8, speed: 663.3 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3918, avg length: 979.5, speed: 704.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3786, avg length: 946.5, speed: 682.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4080, avg length: 1020.0, speed: 730.9 tok/s
+vLLM generation done - elapsed time: 5.19s, prompts: 4, total tokens: 2204, avg length: 551.0, speed: 425.0 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3182, avg length: 795.5, speed: 581.3 tok/s
+ 79%|███████▉  | 79/100 [34:48<09:20, 26.71s/it]vLLM generation done - elapsed time: 4.84s, prompts: 4, total tokens: 2078, avg length: 519.5, speed: 429.3 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3553, avg length: 888.2, speed: 640.8 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3386, avg length: 846.5, speed: 612.2 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.2 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3515, avg length: 878.8, speed: 639.4 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.8 tok/s
+vLLM generation done - elapsed time: 5.22s, prompts: 4, total tokens: 2628, avg length: 657.0, speed: 503.5 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3443, avg length: 860.8, speed: 622.0 tok/s
+ 80%|████████  | 80/100 [35:15<08:53, 26.65s/it]                                                {'loss': -0.0078, 'grad_norm': 0.02275843732059002, 'learning_rate': 1.0500000000000001e-06, 'on_policy_loss': -0.0078, 'epoch': 0.09}
+ 80%|████████  | 80/100 [35:15<08:53, 26.65s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3409, avg length: 852.2, speed: 618.1 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3831, avg length: 957.8, speed: 689.9 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4090, avg length: 1022.5, speed: 734.8 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4058, avg length: 1014.5, speed: 723.7 tok/s
+vLLM generation done - elapsed time: 5.37s, prompts: 4, total tokens: 2896, avg length: 724.0, speed: 539.0 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2934, avg length: 733.5, speed: 541.3 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3304, avg length: 826.0, speed: 602.2 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3387, avg length: 846.8, speed: 613.7 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_80.json
+================================================================================
+
+ 81%|████████  | 81/100 [35:41<08:24, 26.53s/it]vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3369, avg length: 842.2, speed: 613.8 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3660, avg length: 915.0, speed: 661.1 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3160, avg length: 790.0, speed: 579.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3578, avg length: 894.5, speed: 646.0 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3396, avg length: 849.0, speed: 617.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3773, avg length: 943.2, speed: 680.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3701, avg length: 925.2, speed: 667.5 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3781, avg length: 945.2, speed: 681.2 tok/s
+ 82%|████████▏ | 82/100 [36:07<07:56, 26.46s/it]                                                {'loss': -0.0087, 'grad_norm': 0.025721652433276176, 'learning_rate': 9.500000000000001e-07, 'on_policy_loss': -0.0087, 'epoch': 0.09}
+ 82%|████████▏ | 82/100 [36:07<07:56, 26.46s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3206, avg length: 801.5, speed: 589.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3869, avg length: 967.2, speed: 694.8 tok/s
+vLLM generation done - elapsed time: 3.56s, prompts: 4, total tokens: 2169, avg length: 542.2, speed: 609.9 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3725, avg length: 931.2, speed: 673.6 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 2894, avg length: 723.5, speed: 533.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4051, avg length: 1012.8, speed: 726.3 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3525, avg length: 881.2, speed: 635.2 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 731.4 tok/s
+ 83%|████████▎ | 83/100 [36:34<07:30, 26.48s/it]vLLM generation done - elapsed time: 5.14s, prompts: 4, total tokens: 3263, avg length: 815.8, speed: 634.5 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3257, avg length: 814.2, speed: 588.7 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 2955, avg length: 738.8, speed: 538.9 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3861, avg length: 965.2, speed: 697.2 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3089, avg length: 772.2, speed: 562.4 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3551, avg length: 887.8, speed: 644.6 tok/s
+vLLM generation done - elapsed time: 5.39s, prompts: 4, total tokens: 3128, avg length: 782.0, speed: 580.4 tok/s
+vLLM generation done - elapsed time: 5.63s, prompts: 4, total tokens: 3864, avg length: 966.0, speed: 686.5 tok/s
+ 84%|████████▍ | 84/100 [37:00<07:02, 26.43s/it]                                                {'loss': -0.0086, 'grad_norm': 0.025042660534381866, 'learning_rate': 8.500000000000001e-07, 'on_policy_loss': -0.0086, 'epoch': 0.09}
+ 84%|████████▍ | 84/100 [37:00<07:02, 26.43s/it]vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 3374, avg length: 843.5, speed: 623.2 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.1 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3383, avg length: 845.8, speed: 614.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3947, avg length: 986.8, speed: 709.2 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3240, avg length: 810.0, speed: 591.8 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3770, avg length: 942.5, speed: 677.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3482, avg length: 870.5, speed: 629.9 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3796, avg length: 949.0, speed: 683.7 tok/s
+ 85%|████████▌ | 85/100 [37:27<06:36, 26.46s/it]vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3281, avg length: 820.2, speed: 595.7 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3536, avg length: 884.0, speed: 641.3 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2953, avg length: 738.2, speed: 554.6 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3752, avg length: 938.0, speed: 675.9 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3335, avg length: 833.8, speed: 606.0 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3557, avg length: 889.2, speed: 643.6 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4031, avg length: 1007.8, speed: 723.9 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4094, avg length: 1023.5, speed: 734.3 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_85.json
+================================================================================
+
+ 86%|████████▌ | 86/100 [37:53<06:10, 26.45s/it]                                                {'loss': -0.0089, 'grad_norm': 0.023413699120283127, 'learning_rate': 7.5e-07, 'on_policy_loss': -0.0089, 'epoch': 0.09}
+ 86%|████████▌ | 86/100 [37:53<06:10, 26.45s/it]vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3644, avg length: 911.0, speed: 660.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.8 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3213, avg length: 803.2, speed: 589.0 tok/s
+vLLM generation done - elapsed time: 5.65s, prompts: 4, total tokens: 3971, avg length: 992.8, speed: 702.5 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3220, avg length: 805.0, speed: 584.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3877, avg length: 969.2, speed: 700.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.0 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 732.6 tok/s
+ 87%|████████▋ | 87/100 [38:20<05:44, 26.52s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3073, avg length: 768.2, speed: 562.5 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4044, avg length: 1011.0, speed: 726.1 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3148, avg length: 787.0, speed: 577.9 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.6 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3167, avg length: 791.8, speed: 581.7 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3086, avg length: 771.5, speed: 565.0 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3159, avg length: 789.8, speed: 578.1 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3592, avg length: 898.0, speed: 653.3 tok/s
+ 88%|████████▊ | 88/100 [38:46<05:17, 26.44s/it]                                                {'loss': -0.0084, 'grad_norm': 0.023917125537991524, 'learning_rate': 6.5e-07, 'on_policy_loss': -0.0084, 'epoch': 0.1}
+ 88%|████████▊ | 88/100 [38:46<05:17, 26.44s/it]vLLM generation done - elapsed time: 5.16s, prompts: 4, total tokens: 2074, avg length: 518.5, speed: 402.1 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4084, avg length: 1021.0, speed: 731.6 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2797, avg length: 699.2, speed: 517.4 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3480, avg length: 870.0, speed: 628.8 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3510, avg length: 877.5, speed: 637.6 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3496, avg length: 874.0, speed: 634.2 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2880, avg length: 720.0, speed: 532.3 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3692, avg length: 923.0, speed: 666.3 tok/s
+ 89%|████████▉ | 89/100 [39:12<04:50, 26.40s/it]vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3474, avg length: 868.5, speed: 632.0 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3608, avg length: 902.0, speed: 652.1 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3201, avg length: 800.2, speed: 588.0 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3478, avg length: 869.5, speed: 631.7 tok/s
+vLLM generation done - elapsed time: 5.33s, prompts: 4, total tokens: 2704, avg length: 676.0, speed: 507.5 tok/s
+vLLM generation done - elapsed time: 5.42s, prompts: 4, total tokens: 3166, avg length: 791.5, speed: 584.5 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3613, avg length: 903.2, speed: 654.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3718, avg length: 929.5, speed: 671.3 tok/s
+ 90%|█████████ | 90/100 [39:38<04:23, 26.32s/it]                                                {'loss': -0.0092, 'grad_norm': 0.025644436478614807, 'learning_rate': 5.5e-07, 'on_policy_loss': -0.0092, 'epoch': 0.1}
+ 90%|█████████ | 90/100 [39:39<04:23, 26.32s/it]vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3154, avg length: 788.5, speed: 578.2 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3512, avg length: 878.0, speed: 635.7 tok/s
+vLLM generation done - elapsed time: 5.40s, prompts: 4, total tokens: 2837, avg length: 709.2, speed: 525.5 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.9 tok/s
+vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3104, avg length: 776.0, speed: 570.8 tok/s
+vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3397, avg length: 849.2, speed: 619.2 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3588, avg length: 897.0, speed: 649.2 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3714, avg length: 928.5, speed: 671.3 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_90.json
+================================================================================
+
+ 91%|█████████ | 91/100 [40:05<03:57, 26.34s/it]vLLM generation done - elapsed time: 5.44s, prompts: 4, total tokens: 3261, avg length: 815.2, speed: 599.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3809, avg length: 952.2, speed: 683.6 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3667, avg length: 916.8, speed: 664.6 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 3988, avg length: 997.0, speed: 711.4 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3433, avg length: 858.2, speed: 618.7 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3077, avg length: 769.2, speed: 562.8 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3631, avg length: 907.8, speed: 655.8 tok/s
+ 92%|█████████▏| 92/100 [40:31<03:31, 26.42s/it]                                                {'loss': -0.0088, 'grad_norm': 0.02438296750187874, 'learning_rate': 4.5000000000000003e-07, 'on_policy_loss': -0.0088, 'epoch': 0.1}
+ 92%|█████████▏| 92/100 [40:32<03:31, 26.42s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3026, avg length: 756.5, speed: 554.2 tok/s
+vLLM generation done - elapsed time: 5.51s, prompts: 4, total tokens: 3604, avg length: 901.0, speed: 653.6 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3495, avg length: 873.8, speed: 631.2 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.9 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3643, avg length: 910.8, speed: 659.0 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 730.8 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3411, avg length: 852.8, speed: 617.8 tok/s
+vLLM generation done - elapsed time: 5.59s, prompts: 4, total tokens: 4043, avg length: 1010.8, speed: 723.9 tok/s
+ 93%|█████████▎| 93/100 [40:58<03:05, 26.46s/it]vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.0 tok/s
+vLLM generation done - elapsed time: 5.60s, prompts: 4, total tokens: 4046, avg length: 1011.5, speed: 723.1 tok/s
+vLLM generation done - elapsed time: 5.06s, prompts: 4, total tokens: 2828, avg length: 707.0, speed: 558.8 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 729.8 tok/s
+vLLM generation done - elapsed time: 5.30s, prompts: 4, total tokens: 2807, avg length: 701.8, speed: 529.6 tok/s
+vLLM generation done - elapsed time: 5.35s, prompts: 4, total tokens: 2770, avg length: 692.5, speed: 517.4 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3279, avg length: 819.8, speed: 600.2 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3471, avg length: 867.8, speed: 632.9 tok/s
+ 94%|█████████▍| 94/100 [41:24<02:38, 26.38s/it]                                                {'loss': -0.0085, 'grad_norm': 0.02619663067162037, 'learning_rate': 3.5000000000000004e-07, 'on_policy_loss': -0.0085, 'epoch': 0.1}
+ 94%|█████████▍| 94/100 [41:24<02:38, 26.38s/it]vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3410, avg length: 852.5, speed: 621.6 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3791, avg length: 947.8, speed: 681.2 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3214, avg length: 803.5, speed: 587.3 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3958, avg length: 989.5, speed: 709.0 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.4 tok/s
+vLLM generation done - elapsed time: 5.61s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 730.4 tok/s
+vLLM generation done - elapsed time: 5.28s, prompts: 4, total tokens: 2261, avg length: 565.2, speed: 428.2 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3756, avg length: 939.0, speed: 677.8 tok/s
+ 95%|█████████▌| 95/100 [41:51<02:12, 26.42s/it]vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3732, avg length: 933.0, speed: 674.1 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3661, avg length: 915.2, speed: 657.2 tok/s
+vLLM generation done - elapsed time: 5.31s, prompts: 4, total tokens: 2619, avg length: 654.8, speed: 493.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3479, avg length: 869.8, speed: 630.7 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3368, avg length: 842.0, speed: 612.7 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3640, avg length: 910.0, speed: 658.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 3900, avg length: 975.0, speed: 700.5 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 735.2 tok/s
+
+================================================================================
+Saved 80 generation outputs to:
+  output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/generations/generations_step_95.json
+================================================================================
+
+ 96%|█████████▌| 96/100 [42:17<01:45, 26.41s/it]                                                {'loss': -0.0085, 'grad_norm': 0.022288281470537186, 'learning_rate': 2.5000000000000004e-07, 'on_policy_loss': -0.0085, 'epoch': 0.1}
+ 96%|█████████▌| 96/100 [42:17<01:45, 26.41s/it]vLLM generation done - elapsed time: 5.49s, prompts: 4, total tokens: 3412, avg length: 853.0, speed: 621.4 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3327, avg length: 831.8, speed: 604.6 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3632, avg length: 908.0, speed: 657.0 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4085, avg length: 1021.2, speed: 734.0 tok/s
+vLLM generation done - elapsed time: 5.55s, prompts: 4, total tokens: 3807, avg length: 951.8, speed: 685.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3896, avg length: 974.0, speed: 700.6 tok/s
+vLLM generation done - elapsed time: 5.43s, prompts: 4, total tokens: 2986, avg length: 746.5, speed: 549.8 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.9 tok/s
+ 97%|█████████▋| 97/100 [42:43<01:19, 26.37s/it]vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3180, avg length: 795.0, speed: 581.9 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3474, avg length: 868.5, speed: 633.5 tok/s
+vLLM generation done - elapsed time: 5.48s, prompts: 4, total tokens: 3107, avg length: 776.8, speed: 567.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3394, avg length: 848.5, speed: 614.8 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 2998, avg length: 749.5, speed: 550.2 tok/s
+vLLM generation done - elapsed time: 5.46s, prompts: 4, total tokens: 3129, avg length: 782.2, speed: 572.8 tok/s
+vLLM generation done - elapsed time: 5.56s, prompts: 4, total tokens: 3755, avg length: 938.8, speed: 675.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 3999, avg length: 999.8, speed: 717.2 tok/s
+ 98%|█████████▊| 98/100 [43:09<00:52, 26.31s/it]                                                {'loss': -0.0088, 'grad_norm': 0.02593892067670822, 'learning_rate': 1.5000000000000002e-07, 'on_policy_loss': -0.0088, 'epoch': 0.11}
+ 98%|█████████▊| 98/100 [43:10<00:52, 26.31s/it]vLLM generation done - elapsed time: 5.28s, prompts: 4, total tokens: 2673, avg length: 668.2, speed: 506.6 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.5 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3484, avg length: 871.0, speed: 633.5 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 733.8 tok/s
+vLLM generation done - elapsed time: 5.45s, prompts: 4, total tokens: 3035, avg length: 758.8, speed: 557.3 tok/s
+vLLM generation done - elapsed time: 5.50s, prompts: 4, total tokens: 3296, avg length: 824.0, speed: 598.8 tok/s
+vLLM generation done - elapsed time: 5.32s, prompts: 4, total tokens: 2802, avg length: 700.5, speed: 526.8 tok/s
+vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3258, avg length: 814.5, speed: 596.0 tok/s
+ 99%|█████████▉| 99/100 [43:36<00:26, 26.33s/it]vLLM generation done - elapsed time: 5.47s, prompts: 4, total tokens: 3305, avg length: 826.2, speed: 604.1 tok/s
+vLLM generation done - elapsed time: 5.54s, prompts: 4, total tokens: 3757, avg length: 939.2, speed: 677.6 tok/s
+vLLM generation done - elapsed time: 5.41s, prompts: 4, total tokens: 2787, avg length: 696.8, speed: 515.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3612, avg length: 903.0, speed: 654.1 tok/s
+vLLM generation done - elapsed time: 5.52s, prompts: 4, total tokens: 3600, avg length: 900.0, speed: 651.8 tok/s
+vLLM generation done - elapsed time: 5.58s, prompts: 4, total tokens: 4096, avg length: 1024.0, speed: 734.3 tok/s
+vLLM generation done - elapsed time: 5.53s, prompts: 4, total tokens: 3466, avg length: 866.5, speed: 627.3 tok/s
+vLLM generation done - elapsed time: 5.57s, prompts: 4, total tokens: 4029, avg length: 1007.2, speed: 722.7 tok/s
+100%|██████████| 100/100 [44:02<00:00, 26.34s/it]                                                 {'loss': -0.009, 'grad_norm': 0.02797532267868519, 'learning_rate': 5.0000000000000004e-08, 'on_policy_loss': -0.009, 'epoch': 0.11}
+100%|██████████| 100/100 [44:02<00:00, 26.34s/it]                                                 {'train_runtime': 2646.2858, 'train_samples_per_second': 1.209, 'train_steps_per_second': 0.038, 'train_loss': -0.005545117259025574, 'epoch': 0.11}
+100%|██████████| 100/100 [44:06<00:00, 26.34s/it]100%|██████████| 100/100 [44:06<00:00, 26.46s/it]
+[rank0]:[W1111 17:57:54.222363175 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank1]:[W1111 17:57:56.860456128 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

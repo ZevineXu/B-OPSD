@@ -1,0 +1,183 @@
+INFO 11-11 20:08:27 [__init__.py:216] Automatically detected platform cuda.
+Auto-setting top_p to 0.95 for thinking mode
+Results will be saved to: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/repeated_eval/20261111_171303_3766663/aime24_gpu0/aime24_checkpoint-50_sweep-1.json
+
+======================================================================
+QWEN3 MATH EVALUATION WITH THINKING MODE
+======================================================================
+Dataset: AIME24
+Base model: /work/xuzhi/models/Qwen3-1.7B
+Checkpoint: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/checkpoint-50
+Thinking Mode: ENABLED ✓
+Max tokens: 38912
+Temperature: 1.0 (Qwen3 thinking mode)
+Top-p: 0.95
+Top-k: -1
+Min-p: 0.0
+Presence penalty: 0.0
+Num samples: All
+Val-N (solutions per problem): 12
+Output file: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/repeated_eval/20261111_171303_3766663/aime24_gpu0/aime24_checkpoint-50_sweep-1.json
+GPU memory utilization: 0.95
+Tensor parallel size: 1
+Max concurrent sequences: 64
+======================================================================
+
+Loading model with vLLM from: /work/xuzhi/models/Qwen3-1.7B
+Auto-setting max_model_len to 40960 for thinking mode
+LoRA adapter path provided: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/checkpoint-50
+LoRA weights found. Enabling LoRA support...
+INFO 11-11 20:08:29 [utils.py:233] non-default args: {'trust_remote_code': True, 'max_model_len': 40960, 'distributed_executor_backend': 'mp', 'gpu_memory_utilization': 0.95, 'max_num_seqs': 64, 'disable_log_stats': True, 'enforce_eager': True, 'enable_lora': True, 'max_lora_rank': 64, 'max_cpu_loras': 1, 'model': '/work/xuzhi/models/Qwen3-1.7B'}
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+INFO 11-11 20:08:29 [model.py:547] Resolved architecture: Qwen3ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-11 20:08:29 [model.py:1510] Using max model len 40960
+INFO 11-11 20:08:31 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 11-11 20:08:31 [lora.py:92] `lora_extra_vocab_size` is deprecated and will be removed in v0.12.0. Additional vocabulary support for LoRA adapters is being phased out.
+INFO 11-11 20:08:31 [__init__.py:381] Cudagraph is disabled under eager mode
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:31 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:31 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/work/xuzhi/models/Qwen3-1.7B', speculative_config=None, tokenizer='/work/xuzhi/models/Qwen3-1.7B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/work/xuzhi/models/Qwen3-1.7B, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":null,"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":0,"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":0,"local_cache_dir":null}
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m WARNING 11-11 20:08:31 [multiproc_executor.py:720] Reducing Torch parallelism from 64 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:31 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 16777216, 10, 'psm_81137d0d'), local_subscribe_addr='ipc:///tmp/c2806b99-afc4-46bf-af21-42b423994f1b', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:33 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_6136bf86'), local_subscribe_addr='ipc:///tmp/71e88859-142a-41e2-8ae4-8bede1d05f8d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[rank0]:[W1111 20:08:34.633096935 ProcessGroupGloo.cpp:514] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:34 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m WARNING 11-11 20:08:34 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:34 [gpu_model_runner.py:2602] Starting to load model /work/xuzhi/models/Qwen3-1.7B...
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:34 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:34 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  3.30it/s]
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  3.30it/s]
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m 
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:35 [default_loader.py:267] Loading weights took 0.72 seconds
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:35 [punica_selector.py:19] Using PunicaWrapperGPU.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:35 [gpu_model_runner.py:2653] Model loading took 3.3458 GiB and 0.905398 seconds
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m INFO 11-11 20:08:37 [gpu_worker.py:298] Available KV cache memory: 71.10 GiB
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:38 [kv_cache_utils.py:1087] GPU KV cache size: 665,664 tokens
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:38 [kv_cache_utils.py:1091] Maximum concurrency for 40,960 tokens per request: 16.25x
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m [1;36m(Worker pid=3944340)[0;0m WARNING 11-11 20:08:38 [cudagraph_dispatcher.py:106] cudagraph dispatching keys are not initialized. No cudagraph will be used.
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:38 [core.py:210] init engine (profile, create kv cache, warmup model) took 2.14 seconds
+[1;36m(EngineCore_DP0 pid=3944334)[0;0m INFO 11-11 20:08:38 [__init__.py:381] Cudagraph is disabled under eager mode
+INFO 11-11 20:08:38 [llm.py:306] Supported_tasks: ['generate']
+
+======================================================================
+MODEL DTYPE INFORMATION
+======================================================================
+vLLM Model Config dtype: torch.bfloat16
+vLLM Model quantization: None
+KV cache dtype: auto
+======================================================================
+
+vLLM model loaded successfully!
+✓ Successfully created LoRA request for: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/checkpoint-50
+
+======================================================================
+EVALUATION CONFIGURATION
+======================================================================
+Dataset: AIME24
+Thinking Mode: ENABLED
+Temperature: 1.0 (Qwen3 thinking mode)
+Top-P: 0.95
+Top-K: -1
+Min-P: 0.0
+Presence Penalty: 0.0
+Max New Tokens: 38912
+Val-N (solutions per problem): 12
+======================================================================
+
+Loading AIME24 dataset...
+Loaded HuggingFaceH4/aime_2024 dataset with 30 problems
+Evaluating on 30 problems with vLLM batch inference...
+
+Running vLLM batch inference on 30 problems...
+Using generate interface with manual chat template...
+
+======================================================================
+GENERATION DTYPE CHECK
+======================================================================
+Model dtype: torch.bfloat16
+Quantization: None
+KV cache dtype: auto
+Using LoRA: True
+LoRA path: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/checkpoint-50
+======================================================================
+
+Adding requests:   0%|          | 0/30 [00:00<?, ?it/s]WARNING 11-11 20:08:45 [processor.py:215] vLLM has deprecated support for supporting different tokenizers for different LoRAs. By default, vLLM uses base model's tokenizer. If you are using a LoRA with its own tokenizer, consider specifying `--tokenizer [lora_path]` to use the LoRA tokenizer.
+Adding requests: 100%|██████████| 30/30 [00:00<00:00, 833.02it/s]
+Processed prompts:   0%|          | 0/360 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   3%|▎         | 12/360 [05:12<2:31:05, 26.05s/it, est. speed input: 5.99 toks/s, output: 235.52 toks/s]Processed prompts:   7%|▋         | 24/360 [20:25<5:10:42, 55.48s/it, est. speed input: 2.55 toks/s, output: 250.04 toks/s]Processed prompts:  10%|█         | 36/360 [24:20<3:31:01, 39.08s/it, est. speed input: 2.86 toks/s, output: 338.77 toks/s]Processed prompts:  13%|█▎        | 48/360 [26:51<2:28:51, 28.63s/it, est. speed input: 3.56 toks/s, output: 453.31 toks/s]Processed prompts:  17%|█▋        | 60/360 [35:22<2:48:16, 33.65s/it, est. speed input: 3.26 toks/s, output: 491.04 toks/s]Processed prompts:  20%|██        | 72/360 [41:19<2:35:12, 32.33s/it, est. speed input: 3.15 toks/s, output: 476.45 toks/s]Processed prompts:  23%|██▎       | 84/360 [42:38<1:50:02, 23.92s/it, est. speed input: 3.74 toks/s, output: 504.23 toks/s]Processed prompts:  27%|██▋       | 96/360 [43:29<1:17:40, 17.65s/it, est. speed input: 4.22 toks/s, output: 595.31 toks/s]Processed prompts:  30%|███       | 108/360 [49:26<1:30:01, 21.44s/it, est. speed input: 4.20 toks/s, output: 591.02 toks/s]Processed prompts:  33%|███▎      | 120/360 [50:16<1:04:26, 16.11s/it, est. speed input: 4.44 toks/s, output: 622.24 toks/s]Processed prompts:  37%|███▋      | 132/360 [52:23<54:47, 14.42s/it, est. speed input: 4.93 toks/s, output: 709.68 toks/s]  Processed prompts:  40%|████      | 144/360 [58:17<1:08:20, 18.98s/it, est. speed input: 4.67 toks/s, output: 676.25 toks/s]Processed prompts:  43%|████▎     | 156/360 [1:02:39<1:07:30, 19.85s/it, est. speed input: 4.72 toks/s, output: 683.77 toks/s]Processed prompts:  47%|████▋     | 168/360 [1:05:17<57:05, 17.84s/it, est. speed input: 4.86 toks/s, output: 703.41 toks/s]  Processed prompts:  50%|█████     | 180/360 [1:06:58<44:58, 14.99s/it, est. speed input: 5.03 toks/s, output: 753.58 toks/s]Processed prompts:  53%|█████▎    | 192/360 [1:18:06<1:16:15, 27.23s/it, est. speed input: 4.53 toks/s, output: 676.93 toks/s]Processed prompts:  57%|█████▋    | 204/360 [1:24:03<1:12:45, 27.99s/it, est. speed input: 4.39 toks/s, output: 668.62 toks/s]Processed prompts:  60%|██████    | 216/360 [1:26:43<56:37, 23.60s/it, est. speed input: 4.57 toks/s, output: 699.68 toks/s]  Processed prompts:  63%|██████▎   | 228/360 [1:35:14<1:04:28, 29.31s/it, est. speed input: 4.39 toks/s, output: 695.78 toks/s]Processed prompts:  67%|██████▋   | 240/360 [1:40:52<57:55, 28.96s/it, est. speed input: 4.58 toks/s, output: 712.40 toks/s]  Processed prompts:  70%|███████   | 252/360 [1:51:08<1:04:13, 35.68s/it, est. speed input: 4.46 toks/s, output: 661.03 toks/s]Processed prompts:  73%|███████▎  | 264/360 [1:56:46<53:28, 33.43s/it, est. speed input: 4.53 toks/s, output: 681.97 toks/s]  Processed prompts:  77%|███████▋  | 276/360 [1:59:38<38:44, 27.68s/it, est. speed input: 4.76 toks/s, output: 700.33 toks/s]Processed prompts:  80%|████████  | 288/360 [2:07:02<36:35, 30.49s/it, est. speed input: 4.64 toks/s, output: 690.67 toks/s]Processed prompts:  83%|████████▎ | 300/360 [2:09:19<24:46, 24.77s/it, est. speed input: 4.69 toks/s, output: 695.91 toks/s]Processed prompts:  87%|████████▋ | 312/360 [2:12:51<18:06, 22.63s/it, est. speed input: 4.69 toks/s, output: 710.18 toks/s]Processed prompts:  90%|█████████ | 324/360 [2:18:12<14:19, 23.87s/it, est. speed input: 4.74 toks/s, output: 711.88 toks/s]Processed prompts:  93%|█████████▎| 336/360 [2:22:36<09:19, 23.32s/it, est. speed input: 4.77 toks/s, output: 715.90 toks/s]Processed prompts:  97%|█████████▋| 348/360 [2:24:22<03:47, 18.96s/it, est. speed input: 5.29 toks/s, output: 744.55 toks/s]Processed prompts: 100%|██████████| 360/360 [2:28:20<00:00, 19.23s/it, est. speed input: 5.27 toks/s, output: 762.45 toks/s]Processed prompts: 100%|██████████| 360/360 [2:28:20<00:00, 19.23s/it, est. speed input: 5.27 toks/s, output: 762.45 toks/s]Processed prompts: 100%|██████████| 360/360 [2:28:20<00:00, 24.72s/it, est. speed input: 5.27 toks/s, output: 762.45 toks/s]
+
+Processing results...
+Grading:   0%|          | 0/30 [00:00<?, ?problem/s]Grading:   3%|▎         | 1/30 [00:00<00:02,  9.70problem/s, Avg@12: 100.0% | Pass@12: 100.0% | Formatted: 100.0%]Grading:  50%|█████     | 15/30 [00:00<00:00, 84.44problem/s, Avg@12: 66.1% | Pass@12: 80.0% | Formatted: 100.0%] Grading:  80%|████████  | 24/30 [00:00<00:00, 51.83problem/s, Avg@12: 58.0% | Pass@12: 83.3% | Formatted: 99.7%] Grading: 100%|██████████| 30/30 [00:00<00:00, 58.17problem/s, Avg@12: 54.2% | Pass@12: 76.7% | Formatted: 99.2%]
+
+======================================================================
+Progress: 10/30
+Pass@12: 80.00%
+Average@12: 65.83%
+Format Rate: 100.00%
+Last problem: Jen enters a lottery by picking $4$ distinct numbers from $S=\{1,2,3,\cdots,9,10\}.$ $4$ numbers are...
+Solutions correct: 12/12
+Majority vote: ✓
+Ground truth: 116
+======================================================================
+
+
+======================================================================
+Progress: 20/30
+Pass@12: 85.00%
+Average@12: 60.42%
+Format Rate: 100.00%
+Last problem: Let $\omega\neq 1$ be a 13th root of unity. Find the remainder when
+\[\prod_{k=0}^{12}(2-2\omega^k+\...
+Solutions correct: 11/12
+Majority vote: ✓
+Ground truth: 321
+======================================================================
+
+
+======================================================================
+Progress: 30/30
+Pass@12: 76.67%
+Average@12: 54.17%
+Format Rate: 99.17%
+Last problem: There is a collection of $25$ indistinguishable white chips and $25$ indistinguishable black chips. ...
+Solutions correct: 0/12
+Majority vote: ✗
+Ground truth: 902
+======================================================================
+
+
+======================================================================
+FINAL RESULTS
+======================================================================
+Dataset: AIME24
+Thinking Mode: ENABLED
+Total problems: 30
+Solutions per problem: 12
+Total solutions: 360
+
+Metrics:
+  Pass@12: 76.67% (23/30)
+  Average@12: 54.17% (195/360)
+  Majority Vote@12: 63.33% (19/30)
+
+Formatting:
+  Formatted (boxed) answers: 357/360
+  Format rate: 99.17%
+======================================================================
+
+Detailed results saved to: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/repeated_eval/20261111_171303_3766663/aime24_gpu0/aime24_checkpoint-50_sweep-1.json
+
+======================================================================
+EVALUATION COMPLETE!
+======================================================================
+Final Average@12: 54.17%
+Results saved to: ./output_my/qwen31b_problem_brief_opsd_my_v3_base_model_brief_selfthink_refresh/qwen31b_problem_brief_opsd_my_v3_base_model_brief_refresh/repeated_eval/20261111_171303_3766663/aime24_gpu0/aime24_checkpoint-50_sweep-1.json
+======================================================================
+
